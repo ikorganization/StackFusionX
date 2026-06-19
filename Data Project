@@ -1,0 +1,16 @@
+---
+
+### 7. Data Project
+```markdown
+# Data Processing 📊
+
+## Description
+Scripts for data cleaning and analysis.
+
+## Requirements
+- pandas
+- numpy
+
+## Run
+```bash
+python main.py
