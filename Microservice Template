@@ -1,0 +1,13 @@
+---
+
+### 8. Microservice Template
+```markdown
+# Microservice 🚀
+
+## Features
+- REST API
+- Docker support
+
+## Build
+```bash
+docker build -t service .
